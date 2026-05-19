@@ -67,7 +67,7 @@ A unified wrapper processes all incoming requests. It first queries the SQLite/M
 ### Installation
 1. **Clone the repository:**
    ```bash
-   git clone [<your-repository-url>](https://github.com/Demir001/Cyber-Recon-OSINT-Gateway-API.git)
+   git clone https://github.com/Demir001/Cyber-Recon-OSINT-Gateway-API.git
    cd rapidapi
    ```
 2. **Install dependencies:**
