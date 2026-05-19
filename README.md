@@ -88,8 +88,6 @@ node index.js
 
 ---
 
-## 🌐 RapidAPI Deployment
-This project is pre-configured for RapidAPI integration. It handles CORS automatically, normalizes error responses, gracefully shuts down processes, and outputs strictly structured JSON, ensuring a seamless experience for your API consumers.
 
 <div align="center">
   <i>Developed for seamless Cyber Reconnaissance and Threat Intelligence.</i>
